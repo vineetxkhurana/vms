@@ -24,6 +24,10 @@ const CAT_ICONS: Record<string, string> = {
   'Adult Diapers': 'elderly',
   'Skin Care': 'spa',
   'Baby Care': 'child_friendly',
+  Toothpaste: 'dentistry',
+  'Dish Bar': 'flatware',
+  'Dish Liquid': 'sanitizer',
+  Toothbrush: 'toothbrush',
 }
 
 function ProductsContent() {

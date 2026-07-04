@@ -23,6 +23,10 @@ const CAT_META: Record<string, { icon: string; color: string }> = {
   'Adult Diapers': { icon: 'elderly', color: '#00e5a0' },
   'Skin Care': { icon: 'spa', color: '#7c3aed' },
   'Baby Care': { icon: 'child_friendly', color: '#00c2ff' },
+  Toothpaste: { icon: 'dentistry', color: '#00e5a0' },
+  'Dish Bar': { icon: 'flatware', color: '#7c3aed' },
+  'Dish Liquid': { icon: 'sanitizer', color: '#00e5a0' },
+  Toothbrush: { icon: 'toothbrush', color: '#00c2ff' },
 }
 
 const TRUST = [
