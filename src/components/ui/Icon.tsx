@@ -24,7 +24,11 @@ export function Icon({
   style?: React.CSSProperties
 }) {
   if (name in SVG_ICONS) {
-    return <span className={className} style={style}>{SVG_ICONS[name]}</span>
+    return (
+      <span className={className} style={style}>
+        {SVG_ICONS[name]}
+      </span>
+    )
   }
   return (
     <span
