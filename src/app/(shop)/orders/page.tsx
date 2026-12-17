@@ -7,7 +7,7 @@ import { StatusBadge } from '@/components/ui/StatusBadge'
 import { EmptyState } from '@/components/ui/EmptyState'
 import { SkeletonList } from '@/components/ui/Skeleton'
 
-type Order = { id: number; created_at: string; status: string; total: number; items?: unknown[] }
+type Order = { id: number; created_at: number; status: string; total: number; items?: unknown[] }
 
 export default function OrdersPage() {
   const { user, ready } = useAuth()
@@ -82,7 +82,7 @@ export default function OrdersPage() {
                     Order #{o.id}
                   </div>
                   <div style={{ fontSize: 13, color: '#8fafc7', fontFamily: 'Inter, sans-serif' }}>
-                    {new Date(o.created_at).toLocaleDateString('en-IN', {
+                    {new Date(o.created_at * 1000).toLocaleDateString('en-IN', {
                       day: 'numeric',
                       month: 'long',
                       year: 'numeric',
